@@ -1,15 +1,7 @@
-import { useState } from "react";
-import Counter from "./count/count";
-import "./App.css";
+import DownloaderDashboard from "./components/DownloaderDashboard";
 
 function App() {
-  const [counter, setCount] = useState(0);
-
-  return (
-    <>
-      <Counter />
-    </>
-  );
+  return <DownloaderDashboard />;
 }
 
 export default App;
